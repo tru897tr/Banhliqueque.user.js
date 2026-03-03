@@ -5,6 +5,7 @@
 // @author       Nguyễn Thanh Trứ
 // @match        https://*.canva.com/*
 // @match        https://cd-li-10.onrender.com/*
+// @match        https://lichsu10djsk.onrender.com/*
 // @grant        GM_setValue
 // @grant        GM_getValue
 // ==/UserScript==
